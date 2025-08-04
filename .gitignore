@@ -1,0 +1,60 @@
+# Environment files
+.env
+.env.local
+.env.production
+.env.staging
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Screenshots and temporary files
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# API credentials and sensitive data
+*.pickle
+token.pickle
+gmail_creds.json
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/

@@ -1,0 +1,6 @@
+playwright
+python-dotenv
+pyotp
+plaid-python
+alpaca-trade-api
+requests
